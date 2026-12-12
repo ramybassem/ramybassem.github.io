@@ -104,6 +104,23 @@ My day job is helping organizations make their data trusted, discoverable and AI
       </sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://ramybassem.github.io/products/overwatch/"><img src="assets/img/overwatch/app-icon.png" width="72" height="72" alt="Overwatch radar emblem"></a>
+      <br>
+      <b><a href="https://ramybassem.github.io/products/overwatch/">Overwatch</a></b>
+      <br>
+      <em>Situational awareness, heard and understood.</em>
+      <br>
+      A private, offline-first scanner intelligence system: local radio, transcription and incident mapping.
+      <br>
+      stable-v1 · personal build
+      <br>
+      <sub>
+        <a href="https://ramybassem.github.io/products/overwatch/">Live page</a>
+      </sub>
+    </td>
+  </tr>
 </table>
 
 <p align="center">

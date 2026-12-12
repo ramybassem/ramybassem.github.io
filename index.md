@@ -51,6 +51,13 @@ On my own time, **I build products that exist for a reason.** Each one started w
     <span class="status">Live: built for family</span>
   </div>
 
+  <div class="card">
+    <img class="card-icon" src="{{ '/assets/img/overwatch/app-icon.png' | relative_url }}" width="72" height="72" alt="Overwatch radar emblem">
+    <h3><a href="{{ '/products/overwatch/' | relative_url }}">Overwatch</a></h3>
+    <p>My private, offline-first scanner intelligence system. Local radio decoding, on-device transcription, and incidents ranked on an offline map.</p>
+    <span class="status">Personal build</span>
+  </div>
+
 </div>
 
 <p class="note">These are personal projects, independent of my employer, with no shared data, resources or assets. Views are my own.</p>
