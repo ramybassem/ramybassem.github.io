@@ -112,26 +112,26 @@ Overwatch is local-first. A single home server runs the radio decoder, speech-to
 
 ## Screenshots
 
-All screenshots use invented sample data. The map is blurred on purpose.
+All screenshots use invented sample data. The map base is a plain, neutral background with no streets or place names, so no real location is shown.
+
+<figure class="diagram">
+  <img src="{{ '/assets/img/overwatch/overwatch-map.png' | relative_url }}" alt="Overwatch map view: sample incident markers colored red, yellow and blue by tier, a dashed sample DEMO ZONE circle, and the incident card panel on the right, on a plain neutral background.">
+  <figcaption>Map view. Incident markers are colored by tier (red: avoid area, yellow: caution, blue: routine), with the incident cards beside the map. Sample data and a sample zone.</figcaption>
+</figure>
+
+<figure class="diagram">
+  <img src="{{ '/assets/img/overwatch/overwatch-weather.png' | relative_url }}" alt="Overwatch weather view: sample current conditions, sample severe thunderstorm warning and flood watch cards, a blurred weather map, and a sample forecast strip.">
+  <figcaption>Weather view. Conditions heard on NOAA Weather Radio, watches and warnings, and the forecast. Sample data; the weather map is blurred.</figcaption>
+</figure>
+
+<figure class="diagram">
+  <img src="{{ '/assets/img/overwatch/overwatch-conversations.png' | relative_url }}" alt="Overwatch conversations view on desktop, with sample conversations grouped from related calls and placeholder street names.">
+  <figcaption>Conversations. Related calls are grouped into one conversation with a short title. Sample data.</figcaption>
+</figure>
 
 <figure class="diagram">
   <img src="{{ '/assets/img/overwatch/overwatch-incidents.png' | relative_url }}" alt="Overwatch incident list with sample incidents, tier badges, status, a sample zone badge and the address as heard.">
-  <figcaption>Incidents, newest first, with tier, status and the address as heard. Sample data.</figcaption>
-</figure>
-
-<figure class="diagram">
-  <img src="{{ '/assets/img/overwatch/overwatch-map.png' | relative_url }}" alt="Overwatch map view with the map blurred and sample incident cards in the side panel.">
-  <figcaption>The map view with the incident side panel. The map is blurred, and the incidents are samples.</figcaption>
-</figure>
-
-<figure class="diagram">
-  <img src="{{ '/assets/img/overwatch/overwatch-conversations.png' | relative_url }}" alt="Overwatch conversations list on a tablet, with sample conversations grouped from related calls.">
-  <figcaption>Conversations: related calls grouped together. Sample data.</figcaption>
-</figure>
-
-<figure class="diagram">
-  <img src="{{ '/assets/img/overwatch/overwatch-calls-phone.png' | relative_url }}" width="360" alt="Overwatch raw calls view on a phone, with sample transcripts.">
-  <figcaption>Raw calls on a phone, with transcripts. Sample data.</figcaption>
+  <figcaption>Incident list, newest first, with tier, status and the address as heard. Sample data.</figcaption>
 </figure>
 
 ## Status and links
