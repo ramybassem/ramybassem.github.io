@@ -58,6 +58,13 @@ On my own time, **I build products that exist for a reason.** Each one started w
     <span class="status">Personal build</span>
   </div>
 
+  <div class="card">
+    <img class="card-icon" src="{{ '/assets/img/narrapod/app-icon.png' | relative_url }}" width="72" height="72" alt="NarraPod pull-down screen logo">
+    <h3><a href="{{ '/products/narrapod/' | relative_url }}">NarraPod</a></h3>
+    <p>My multi-creator studio for AI-narrated presentations and knowledge podcasts. From an outline to slides, script and narration, then video, podcast RSS and YouTube.</p>
+    <span class="status">Private v1 · personal build</span>
+  </div>
+
 </div>
 
 <p class="note">These are personal projects, independent of my employer, with no shared data, resources or assets. Views are my own.</p>

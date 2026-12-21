@@ -120,6 +120,21 @@ My day job is helping organizations make their data trusted, discoverable and AI
         <a href="https://ramybassem.github.io/products/overwatch/">Live page</a>
       </sub>
     </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://ramybassem.github.io/products/narrapod/"><img src="assets/img/narrapod/app-icon.png" width="72" height="72" alt="NarraPod pull-down screen logo"></a>
+      <br>
+      <b><a href="https://ramybassem.github.io/products/narrapod/">NarraPod</a></b>
+      <br>
+      <em>From outline to narrated show.</em>
+      <br>
+      A multi-creator studio for AI-narrated presentations and knowledge podcasts, from outline to video, podcast feed and YouTube.
+      <br>
+      private v1 · personal build
+      <br>
+      <sub>
+        <a href="https://ramybassem.github.io/products/narrapod/">Live page</a>
+      </sub>
+    </td>
   </tr>
 </table>
 
