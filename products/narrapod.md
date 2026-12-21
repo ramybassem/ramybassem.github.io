@@ -130,6 +130,25 @@ NarraPod is fully serverless on AWS, with zero always-on resources. Amazon Cloud
   <figcaption>From outline to narrated show in four stages: ideate, build slides and script, assemble and publish, then listen in the consumer portal.</figcaption>
 </figure>
 
+## Screenshots
+
+The Creator Studio, stage by stage, for the show "MCP Is the New API: Giving AI Agents Hands Without Giving Them the Keys".
+
+<figure class="diagram">
+  <img src="{{ '/assets/img/narrapod/stage-1-ideate.png' | relative_url }}" alt="NarraPod Studio Stage 1, Ideate with AI: the AI Show Producer chat on the left and the Live Show Outline on the right, with show title, visual theme, category, audience, target duration and the first outline parts.">
+  <figcaption>Stage 1, Ideate with AI. The creator talks the idea through with the AI Show Producer, and the Live Show Outline takes shape beside the chat.</figcaption>
+</figure>
+
+<figure class="diagram">
+  <img src="{{ '/assets/img/narrapod/stage-2a-slides.png' | relative_url }}" alt="NarraPod Studio Stage 2A, Draft and Lock Slides: a 1920 by 1080 slide editor showing slide 1 with bullet points and an AI technical illustration of how APIs and MCP relate, slide tabs above, and Manual Edit and Refine Slide with AI panels on the right.">
+  <figcaption>Stage 2A, Draft &amp; Lock Slides. Each slide is reviewed in the 1920×1080 editor, edited by hand, regenerated, or refined with AI, then the slides are locked and the narration script is generated.</figcaption>
+</figure>
+
+<figure class="diagram">
+  <img src="{{ '/assets/img/narrapod/stage-3-publish.png' | relative_url }}" alt="NarraPod Studio Stage 3, Narrate and Publish: Published Output v2 with Watch in Portal and downloads for MP4, MP3, SRT and VTT, Copy RSS URL and RSS Feed, version history, and a connected YouTube channel ready to publish.">
+  <figcaption>Stage 3, Narrate &amp; Publish. Published Output v2 offers the MP4, MP3, SRT and VTT downloads and the podcast RSS feed, and the connected YouTube channel is ready for publishing.</figcaption>
+</figure>
+
 ## Status and links
 
 - Status: private v1 · personal build
