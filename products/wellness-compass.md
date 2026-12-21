@@ -125,6 +125,11 @@ Wellness Compass is a serverless, single-tenant system on AWS, defined in AWS CD
 </figure>
 
 <figure class="diagram">
+  <img src="{{ '/assets/img/wellness-compass/wellness-compass-architecture.png' | relative_url }}" alt="Wellness Compass architecture on AWS: the iPhone app, Withings scale and AI coach reach CloudFront and the core and mobile HTTP APIs; console, coach and ingestion Lambdas, the health DynamoDB table, Withings SQS and Lambda, the MCP server and the Withings auth table; EventBridge, CloudWatch, Cognito, Secrets Manager and the MCP OAuth table.">
+  <figcaption>Wellness Compass on AWS, end to end: the data flow and deployment pipeline, the core store, Withings sync and read-only MCP flows, and the security controls.</figcaption>
+</figure>
+
+<figure class="diagram">
   <img src="{{ '/assets/img/wellness-compass/flow.svg' | relative_url }}" alt="Journey from Garmin and Withings into one store, then a read-only assistant answer, then a coach button that sends a pointer only.">
   <figcaption>Device data flows into one store. Assistants read it without changing it. A coach button sends a pointer, not health values.</figcaption>
 </figure>

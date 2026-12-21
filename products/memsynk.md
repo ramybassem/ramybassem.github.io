@@ -119,6 +119,11 @@ MemSynk is a serverless, single-tenant-per-deployment service on AWS, built so t
 </figure>
 
 <figure class="diagram">
+  <img src="{{ '/assets/img/memsynk/memsynk-architecture.png' | relative_url }}" alt="MemSynk architecture on AWS: the ledger owner and AI tools reach CloudFront and the HTTP API; one Lambda with a shared domain core, the OAuth 2.1 broker and the concurrency engine; versioned S3 documents, one DynamoDB table and Secrets Manager; CloudWatch alarms, store lifecycle functions, the secret scan, per-AI ledger grants and refresh-token reuse detection.">
+  <figcaption>MemSynk on AWS, end to end: the guarded deployment pipeline, the request, OAuth and revision flows, monitoring, and the security controls.</figcaption>
+</figure>
+
+<figure class="diagram">
   <img src="{{ '/assets/img/memsynk/flow.svg' | relative_url }}" alt="Journey from an invite-only sign-in through connecting an AI tool, pulling or creating a ledger, saving a revision, and continuing in another tool.">
   <figcaption>Connect a tool, pull a ledger, save a new revision, then continue the same work in a different AI.</figcaption>
 </figure>

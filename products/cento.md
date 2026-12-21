@@ -117,6 +117,11 @@ Cento v1 is a serverless personal-finance app on AWS, in the same shape as Welln
 </figure>
 
 <figure class="diagram">
+  <img src="{{ '/assets/img/cento/cento-architecture.png' | relative_url }}" alt="Cento architecture on AWS: the household user and AI assistants reach CloudFront at cento.coach; portal API Lambdas, DynamoDB tables encrypted with KMS, the AI categorizer, EventBridge and SQS, Plaid sync Lambdas and the read-only MCP server; Plaid tokens in Secrets Manager; CloudWatch, SES, KMS and least-privilege IAM.">
+  <figcaption>Cento on AWS, end to end: the deployment pipeline, the portal, sync and read-only MCP flows, monitoring and email, and the security controls.</figcaption>
+</figure>
+
+<figure class="diagram">
   <img src="{{ '/assets/img/cento/flow.svg' | relative_url }}" alt="Journey from opening cento.coach, through Cognito sign-in, read-only Plaid Link, EventBridge and SQS sync, KMS-encrypted DynamoDB, the portal, and a read-only AI coach on /mcp.">
   <figcaption>Sign in, connect a bank read-only, and sync into encrypted tables. The portal and an AI coach both read that data.</figcaption>
 </figure>

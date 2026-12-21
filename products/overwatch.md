@@ -106,6 +106,11 @@ Overwatch is local-first. A single home server runs the radio decoder, speech-to
 </figure>
 
 <figure class="diagram">
+  <img src="{{ '/assets/img/overwatch/overwatch-architecture.png' | relative_url }}" alt="Overwatch architecture: on the home server, Airspy R2 and SDRTrunk feed faster-whisper, the incident pipeline, SQLite and the local web portal; user-defined zones stay in local untracked config; overwatch-cloudsync pushes a signed, filtered copy to an ingest Lambda, DynamoDB mirror, CloudFront portal and Cognito in AWS.">
+  <figcaption>Overwatch, end to end: the local-to-cloud pipeline, the home server, the view-only AWS mirror, and the privacy and security controls.</figcaption>
+</figure>
+
+<figure class="diagram">
   <img src="{{ '/assets/img/overwatch/flow.svg' | relative_url }}" alt="The life of one call: heard and recorded, transcribed and grouped, turned into an incident with a map point and a tier, then shown in the local and cloud portals.">
   <figcaption>The life of one radio call, from the air to a ranked incident on the map.</figcaption>
 </figure>

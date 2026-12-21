@@ -130,6 +130,11 @@ Changes are tracked as Linear tickets and go through a written AI-handoff protoc
 </figure>
 
 <figure class="diagram">
+  <img src="{{ '/assets/img/tntcalc/tntcalc-architecture.png' | relative_url }}" alt="TNTCalc architecture on AWS: athletes and coaches on web and iOS reach CloudFront and S3; the passes API and admin API with their Lambdas, DynamoDB passes, the Game / Barani function, Amazon Bedrock, the user and admin Cognito pools and Cognito / SES mail; CloudWatch, Google Analytics, resource isolation, least-privilege IAM and account deletion.">
+  <figcaption>TNTCalc on AWS, end to end: the blue/green deployment pipeline, the request and sign-in flows, observability, and the security controls.</figcaption>
+</figure>
+
+<figure class="diagram">
   <img src="{{ '/assets/img/tntcalc/flow.svg' | relative_url }}" alt="Journey from opening TNTCalc, entering a skill, seeing the difficulty total, then optionally signing in to save and share.">
   <figcaption>Anyone can build a pass and see its difficulty. Signing in is only for saving, reloading or sharing.</figcaption>
 </figure>

@@ -157,6 +157,11 @@ ScrollScripture serves a short, finite set of passage-and-reflection cards throu
   <figcaption>Clients, then edge, then API, then the publishing pipeline, then data and AI services. Dashed nodes are planned.</figcaption>
 </figure>
 
+<figure class="diagram">
+  <img src="{{ '/assets/img/scrollscripture/scrollscripture-architecture.png' | relative_url }}" alt="ScrollScripture architecture on AWS: readers and editors on web and iOS reach CloudFront and the API; feed and admin Lambdas, DynamoDB, EventBridge, SQS and Step Functions run the content pipeline; editorial workers, Amazon Polly, SNS, APNs and SES deliver posts and audio; CloudWatch, X-Ray, Secrets Manager, IAM and the canonical Scripture guardrail.">
+  <figcaption>ScrollScripture on AWS, end to end: the deployment pipeline, the request and content flows, monitoring, and the security controls.</figcaption>
+</figure>
+
 ## Status and links
 
 - Status: live on the web and iOS
